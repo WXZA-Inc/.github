@@ -6,6 +6,7 @@ WXZA designs, builds and runs digital products across wealth, health, real estat
 
 - **Flagship:** [DomainEx](https://domainex.app) — advertising intelligence for Meta and TikTok ads
 - **Creative branch:** Atable Studio — brands, websites and digital products
+- Client work through Atable Studio includes [Inico Media](https://inicomedia.com) and [Northwest Media LTD](https://www.northwestmedia.ca).
 - **Security:** BEEMAZE — agentic security suite
 - **Open layer:** AYI, sentient-OS and the Lattice
 
